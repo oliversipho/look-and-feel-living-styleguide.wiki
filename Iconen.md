@@ -14,7 +14,7 @@ Dit is hoe mijn versie er uiteindelijk uit is komen te zien:
 
 
 ## Bouwen
-Het vervelende was dat de meeste iconen nog niet op de website stonden maar in de gemaakte componenten van klasgenoten. Ik vond het wel lastig om de code goed in de <pre> en <code> tags te zetten. 
+Het vervelende was dat de meeste iconen nog niet op de website stonden maar in de gemaakte componenten van klasgenoten. Ik vond het wel lastig om de code goed in de *<pre>* en *<code>* tags te zetten. 
 
 
 ## Integreren
