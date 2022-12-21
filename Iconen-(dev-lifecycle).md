@@ -14,7 +14,7 @@ Dit is hoe mijn versie er uiteindelijk uit is komen te zien:
 
 
 ## Bouwen
-Het vervelende was dat de meeste iconen nog niet op de website stonden maar in de gemaakte componenten van klasgenoten. Ik vond het wel lastig om de code goed in de pre en code tags te zetten. Ik heb de al bestaande iconen via img toegevoegd, ik heb ze ook een alt tekst gegeven. De nieuwe/bedachte iconen uit de gemaakte uitwerkingen heb ik via fontawesome en naar wens gestyled met css. Voor het codevoorbeeld heb ik <pre><code> gebruik, vervolgens is dit opgemaakt met css.
+Het vervelende was dat de meeste iconen nog niet op de website stonden maar in de gemaakte componenten van klasgenoten. Ik vond het wel lastig om de code goed in de pre en code tags te zetten. Ik heb de al bestaande iconen via img toegevoegd, ik heb ze ook een alt tekst gegeven. De nieuwe/bedachte iconen uit de gemaakte uitwerkingen heb ik via fontawesome en naar wens gestyled met css. Voor het codevoorbeeld heb ik pre code gebruikt, vervolgens is dit opgemaakt met css.
 
 
 ## Integreren
@@ -22,9 +22,7 @@ We hadden allemaal een eigen html en css bestand. Via GitHub ben ik in mijn eige
 
 
 ## Testen
-Ik heb de website op de mobiele versies getest en omdat het ontwerp zo simpel is kan er weinig fout gaan. Zoals ik eerder al zei komen de twee content blokken onder elkaar te vallen wanneer het breakpoint geactiveerd wordt. Ik heb het al even in het stukje van bouwen bescreven maar ik heb een tijdje zitten spelen met de <pre> tags. Er zat veel te veel spacing in en dat heb ik opgelost.
-
-
+Tijdens het testen van de pagina zijn wij erachter gekomen dat deze na het mergen niet ge=oed functioneert, zo pakt ie de foto's niet en vallen onderdelen van de pagina buiten het beeld. Dit hebben we niet opgelost gekregen, de goeie uitwerking heb ik wel. 
 
 
 
