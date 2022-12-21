@@ -4,7 +4,7 @@ In een groepje hebben we gekeken naar alle elementen op de website van Coding th
 
 ## Ontwerpen
 Om eerlijk te zijn hebben we niet heel veel ontworpen. Thomas had tijdens de presentatie een goed beeld gekregen van de opmaak van een living styleguide en heeft wat inspiratie gezocht bij de living styleguide van de decathlon.
-Omdat hij zijn deel snel af had zijn de andere in het groepje op zijn ontwerp verder gaan werken, om ervoor te zorgen dat we uiteindelijk een product hebben dat wel een geheel is.
+Omdat hij zijn deel snel af had zijn de andere in het groepje op zijn ontwerp verder gaan werken, om ervoor te zorgen dat we uiteindelijk een product hebben dat wel een geheel is. Er is vervolgens een opzetje gemaakt met een header, main en footer, opgemaakt met flex. Richting het einde van het project was het plan om elk kopje dezelfde lay-out te geven.
 
 Dit is hoe hij het toen ontworpen heeft:
 ![image](https://user-images.githubusercontent.com/103258773/208409198-11f49ad9-8c8c-429d-8bb3-b38fbf1fd1ff.png)
@@ -14,11 +14,11 @@ Dit is hoe mijn versie er uiteindelijk uit is komen te zien:
 
 
 ## Bouwen
-Het vervelende was dat de meeste iconen nog niet op de website stonden maar in de gemaakte componenten van klasgenoten. Ik vond het wel lastig om de code goed in de *<pre>* en *<code>* tags te zetten. 
+Het vervelende was dat de meeste iconen nog niet op de website stonden maar in de gemaakte componenten van klasgenoten. Ik vond het wel lastig om de code goed in de pre en code tags te zetten. Ik heb de al bestaande iconen via img toegevoegd, ik heb ze ook een alt tekst gegeven. De nieuwe/bedachte iconen uit de gemaakte uitwerkingen heb ik via fontawesome en naar wens gestyled met css. Voor het codevoorbeeld heb ik <pre><code> gebruik, vervolgens is dit opgemaakt met css.
 
 
 ## Integreren
-Via GitHub ben ik in mijn eigen bestand gaan werken. Daarna heb ik het met het groepje gecombineerd, ik had nog al moeite om mijn stukje te integreren in het algemene project, de live versie heeft dus helaas ook niet de mooiste uitwerking van mijn stuk.
+We hadden allemaal een eigen html en css bestand. Via GitHub ben ik in mijn eigen bestand gaan werken. Daarna heb ik het met het groepje gecombineerd. Uiteindelijk heeft Luuk er een one-page-bestand van gemaakt. Ik had nog al moeite om mijn stukje te integreren in het algemene project, de live versie heeft dus helaas ook niet de mooiste uitwerking van mijn stuk. 
 
 
 ## Testen
